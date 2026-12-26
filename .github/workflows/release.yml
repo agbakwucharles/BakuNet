@@ -40,7 +40,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libwebkit2gtk-4.1-dev librsvg2-dev libayatana-appindicator3-dev patchelf file
       - run: yarn install --frozen-lockfile
+      # PowerShell would turn the comma in the list of bundles into a space.
       - run: yarn tauri build --target ${{ matrix.target }} --bundles ${{ matrix.bundles }}
+        shell: bash
         # Add the signing variables here once certificates exist. See docs/INSTALLATION.md.
       - uses: actions/upload-artifact@v4
         with:
