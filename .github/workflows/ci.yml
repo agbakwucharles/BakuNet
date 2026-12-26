@@ -59,7 +59,7 @@ jobs:
           xvfb-run -a yarn e2e
         env:
           BAKUNET_SHOTS: e2e-shots
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure() && runner.os == 'Linux'
         with: { name: e2e-shots, path: e2e-shots, if-no-files-found: ignore }
 
