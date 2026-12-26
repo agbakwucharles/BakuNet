@@ -28,7 +28,7 @@
     "shortDescription": "Local-first network discovery and monitoring",
     "longDescription": "BakuNet discovers, maps and monitors the networks you administer. Everything stays on your computer.",
     "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
-    "macOS": { "minimumSystemVersion": "12.0" },
+    "macOS": { "minimumSystemVersion": "12.0", "signingIdentity": "-" },
     "linux": {
       "deb": { "depends": ["iproute2"], "recommends": ["gnome-keyring | keepassxc | kwalletmanager"] },
       "rpm": { "depends": ["iproute"] }
