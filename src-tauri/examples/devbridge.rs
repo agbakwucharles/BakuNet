@@ -60,7 +60,7 @@ fn main() {
         app.config().app.security.csp.as_ref().expect("a content security policy").to_string().replace("connect-src", "connect-src 'self'");
     let csp: Arc<str> = csp.into();
     let handle = app.handle().clone();
-    std::thread::spawn(move || {
+    let serve_all = move || {
         tauri::async_runtime::block_on(async move {
             let l = TcpListener::bind(("127.0.0.1", port)).await.expect("bind");
             println!("BakuNet dev bridge: http://127.0.0.1:{port}");
@@ -69,8 +69,16 @@ fn main() {
                 tauri::async_runtime::spawn(async move { drop(serve(s, h, log, &csp).await) });
             }
         });
+    };
+    // The state exists once the app is ready. A request before that would fail.
+    let mut serve_all = Some(serve_all);
+    app.run(move |_, event| {
+        if let tauri::RunEvent::Ready = event
+            && let Some(f) = serve_all.take()
+        {
+            std::thread::spawn(f);
+        }
     });
-    app.run(|_, _| {});
 }
 
 async fn serve(stream: TcpStream, app: tauri::AppHandle<tauri::test::MockRuntime>, log: Arc<Log>, csp: &str) -> std::io::Result<()> {
