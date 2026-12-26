@@ -1,0 +1,16 @@
+name: Router, switch or device report
+description: A device is identified wrongly, or an integration does not read something
+labels: [compatibility]
+body:
+  - type: input
+    id: device
+    attributes: { label: Device, description: Maker, model and firmware version }
+    validations: { required: true }
+  - type: dropdown
+    id: area
+    attributes: { label: Area, options: [SNMP, OpenWrt, Device identification] }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: What BakuNet shows, and what is correct, description: "Include what is listed as not available. Never include community strings or passwords." }
+    validations: { required: true }

@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: "What are you trying to do?", description: "Describe the situation. A solution is optional." }
+    validations: { required: true }
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - { label: "This does not need exploits, credential testing, stealth scanning or a cloud service.", required: true }

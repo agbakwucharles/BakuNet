@@ -1,0 +1,26 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove private details, such as device names, addresses and locations, from text and screenshots. Report security problems privately, as SECURITY.md describes."
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: "What did you do, what did you expect, and what did you see?" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: BakuNet version, description: Settings → General }
+    validations: { required: true }
+  - type: dropdown
+    id: os
+    attributes: { label: System, options: [macOS, Windows, Linux] }
+    validations: { required: true }
+  - type: input
+    id: osversion
+    attributes: { label: System version, placeholder: "For example macOS 27.3, or Ubuntu 24.04 with GNOME" }
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes: { label: Log, description: "Optional. The logs folder is listed in docs/INSTALLATION.md. Credentials are masked, but device names and addresses are not.", render: text }
