@@ -18,7 +18,7 @@ BakuNet is a desktop app that finds the devices on your network, maps them, watc
 
 Everything stays on your computer. There is no account, no cloud service, no telemetry and no subscription. BakuNet is open source under the [MIT license](LICENSE), by TechWithBaku.
 
-> **Status: 0.1, first release.** It has been run and tested on macOS (Apple silicon). On Linux, the backend and interface were tried, but not the installed app. The Windows version has not been run. [docs/STATUS.md](docs/STATUS.md) lists exactly what has been verified.
+> **Status: 0.1, first release.** It has been run and tested on macOS (Apple silicon). On Linux, the backend and interface were tried, but not the installed app. On Windows, CI builds the code and runs the tests, but nobody has tried the app by hand. [docs/STATUS.md](docs/STATUS.md) lists exactly what has been verified.
 
 ## What it does
 

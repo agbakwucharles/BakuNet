@@ -30,17 +30,17 @@ On macOS 27 with Apple silicon:
 - On Ubuntu 24.04 (ARM), the backend found all nine devices of an isolated container network, and the dashboard, map, inventory, monitoring and ping worked. The interface ran in a browser, not in the app window.
 - Speed with 400 devices, 100 monitors and 2 million stored checks: device and monitor queries took 15 ms or less and pages opened in under a second.
 
-The network code also passes type and lint checks for Linux and Windows.
+CI builds the code and runs the Rust tests on Linux, macOS and Windows, and the end-to-end scenarios on Linux.
 
 ## Not verified
 
-- **Linux and Windows installers.** They have not been tried by hand. On Windows, only the network code was checked.
+- **Linux and Windows installers.** They have not been built, and nobody has used the app window on either system.
 - **macOS on Intel.** Not built.
 - **A full scan of a real network.** Not run, because the person who administers the network has to confirm the range.
 - **Real routers and switches.** OpenWrt was tested against recorded responses only, and SNMP only against `snmpd`.
 - **System dialogs.** Choosing files for export, backup, restore and import was not tested by hand. The code behind them has tests.
 - **System notifications, and storing credentials in the system's credential manager from the app.**
-- **GitHub workflows.** Written, but never run.
+- **The release workflow.** Written, but never run. The CI workflow runs on every push.
 
 ## Known limitations
 
