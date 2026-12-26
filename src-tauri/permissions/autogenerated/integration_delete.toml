@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-integration-delete"
+description = "Enables the integration_delete command without any pre-configured scope."
+commands.allow = ["integration_delete"]
+
+[[permission]]
+identifier = "deny-integration-delete"
+description = "Denies the integration_delete command without any pre-configured scope."
+commands.deny = ["integration_delete"]

@@ -1,0 +1,53 @@
+[package]
+name = "bakunet"
+description = "Local-first network discovery, monitoring and diagnostics"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[lib]
+name = "bakunet_lib"
+crate-type = ["rlib"]
+
+[features]
+# Serves the UI's commands over loopback HTTP for browser-based end-to-end tests. Never in releases.
+devbridge = ["tauri/test"]
+
+[[example]]
+name = "devbridge"
+required-features = ["devbridge"]
+
+[build-dependencies]
+tauri-build = { version = "2.8", features = [] }
+
+[dependencies]
+bakunet-netcore = { path = "../crates/netcore" }
+tauri = { version = "2.13", features = [] }
+tauri-plugin-dialog = "2.9"
+tauri-plugin-notification = "2.8"
+tauri-plugin-opener = "2.7"
+tauri-plugin-single-instance = "2.5"
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+ipnet.workspace = true
+futures.workspace = true
+log.workspace = true
+async-trait = "0.1"
+rusqlite = { version = "0.44", features = ["bundled", "backup"] }
+keyring = "4.2"
+zeroize = { version = "1", features = ["derive"] }
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+reqwest = { version = "0.13", default-features = false, features = ["rustls-no-provider", "json"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+x509-parser = "0.18"
+snmp2 = { version = "0.5", default-features = false, features = ["tokio", "crypto-rust", "heap_buffers"] }
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { workspace = true, features = ["test-util"] }

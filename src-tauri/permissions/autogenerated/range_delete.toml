@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-range-delete"
+description = "Enables the range_delete command without any pre-configured scope."
+commands.allow = ["range_delete"]
+
+[[permission]]
+identifier = "deny-range-delete"
+description = "Denies the range_delete command without any pre-configured scope."
+commands.deny = ["range_delete"]

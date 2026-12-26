@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-integration-save"
+description = "Enables the integration_save command without any pre-configured scope."
+commands.allow = ["integration_save"]
+
+[[permission]]
+identifier = "deny-integration-save"
+description = "Denies the integration_save command without any pre-configured scope."
+commands.deny = ["integration_save"]

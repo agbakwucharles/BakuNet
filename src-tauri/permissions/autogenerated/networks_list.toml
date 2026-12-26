@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-networks-list"
+description = "Enables the networks_list command without any pre-configured scope."
+commands.allow = ["networks_list"]
+
+[[permission]]
+identifier = "deny-networks-list"
+description = "Denies the networks_list command without any pre-configured scope."
+commands.deny = ["networks_list"]

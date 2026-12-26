@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-connectivity-history"
+description = "Enables the connectivity_history command without any pre-configured scope."
+commands.allow = ["connectivity_history"]
+
+[[permission]]
+identifier = "deny-connectivity-history"
+description = "Denies the connectivity_history command without any pre-configured scope."
+commands.deny = ["connectivity_history"]

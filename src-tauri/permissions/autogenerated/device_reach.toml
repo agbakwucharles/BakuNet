@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-device-reach"
+description = "Enables the device_reach command without any pre-configured scope."
+commands.allow = ["device_reach"]
+
+[[permission]]
+identifier = "deny-device-reach"
+description = "Denies the device_reach command without any pre-configured scope."
+commands.deny = ["device_reach"]

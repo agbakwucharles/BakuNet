@@ -1,0 +1,31 @@
+[workspace]
+resolver = "3"
+members = ["crates/netcore", "src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT"
+authors = ["TechWithBaku"]
+repository = "https://github.com/agbakwucharles/BakuNet"
+
+[workspace.dependencies]
+tokio = { version = "1.55", features = ["rt-multi-thread", "macros", "sync", "time", "net", "io-util", "process"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+ipnet = { version = "2.12", features = ["serde"] }
+futures = "0.3"
+log = { version = "0.4", features = ["std"] }
+
+# Slim debug info keeps incremental links fast.
+[profile.dev]
+debug = "line-tables-only"
+[profile.dev.package."*"]
+debug = false
+
+[profile.release]
+lto = "thin"
+strip = true

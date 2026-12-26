@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-devices-recognize-all"
+description = "Enables the devices_recognize_all command without any pre-configured scope."
+commands.allow = ["devices_recognize_all"]
+
+[[permission]]
+identifier = "deny-devices-recognize-all"
+description = "Denies the devices_recognize_all command without any pre-configured scope."
+commands.deny = ["devices_recognize_all"]

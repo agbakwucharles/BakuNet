@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-range-add"
+description = "Enables the range_add command without any pre-configured scope."
+commands.allow = ["range_add"]
+
+[[permission]]
+identifier = "deny-range-add"
+description = "Denies the range_add command without any pre-configured scope."
+commands.deny = ["range_add"]

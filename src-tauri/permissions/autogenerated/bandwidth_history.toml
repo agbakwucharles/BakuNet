@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-bandwidth-history"
+description = "Enables the bandwidth_history command without any pre-configured scope."
+commands.allow = ["bandwidth_history"]
+
+[[permission]]
+identifier = "deny-bandwidth-history"
+description = "Denies the bandwidth_history command without any pre-configured scope."
+commands.deny = ["bandwidth_history"]

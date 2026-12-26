@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-topology-get"
+description = "Enables the topology_get command without any pre-configured scope."
+commands.allow = ["topology_get"]
+
+[[permission]]
+identifier = "deny-topology-get"
+description = "Denies the topology_get command without any pre-configured scope."
+commands.deny = ["topology_get"]

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>BakuNet finds and monitors devices on the networks you authorize. Results stay on this Mac.</string>
+  <key>NSBonjourServices</key>
+  <array>
+    <string>_services._dns-sd._udp</string>
+    <string>_http._tcp</string>
+    <string>_ssh._tcp</string>
+    <string>_smb._tcp</string>
+    <string>_ipp._tcp</string>
+    <string>_airplay._tcp</string>
+    <string>_googlecast._tcp</string>
+    <string>_device-info._tcp</string>
+  </array>
+</dict>
+</plist>

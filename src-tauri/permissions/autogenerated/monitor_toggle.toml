@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-monitor-toggle"
+description = "Enables the monitor_toggle command without any pre-configured scope."
+commands.allow = ["monitor_toggle"]
+
+[[permission]]
+identifier = "deny-monitor-toggle"
+description = "Denies the monitor_toggle command without any pre-configured scope."
+commands.deny = ["monitor_toggle"]

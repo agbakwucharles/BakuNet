@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-outages-list"
+description = "Enables the outages_list command without any pre-configured scope."
+commands.allow = ["outages_list"]
+
+[[permission]]
+identifier = "deny-outages-list"
+description = "Denies the outages_list command without any pre-configured scope."
+commands.deny = ["outages_list"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-diag-ping"
+description = "Enables the diag_ping command without any pre-configured scope."
+commands.allow = ["diag_ping"]
+
+[[permission]]
+identifier = "deny-diag-ping"
+description = "Denies the diag_ping command without any pre-configured scope."
+commands.deny = ["diag_ping"]

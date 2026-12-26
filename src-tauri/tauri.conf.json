@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "BakuNet",
+  "mainBinaryName": "bakunet",
+  "identifier": "app.techwithbaku.bakunet",
+  "build": {
+    "beforeDevCommand": "yarn dev",
+    "devUrl": "http://localhost:1430",
+    "beforeBuildCommand": "yarn build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      { "label": "main", "title": "BakuNet", "width": 1320, "height": 840, "minWidth": 960, "minHeight": 620, "backgroundColor": "#0c0c0e" }
+    ],
+    "security": {
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src ipc: http://ipc.localhost; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "capabilities": ["main"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg", "deb", "rpm", "appimage", "nsis"],
+    "category": "Utility",
+    "copyright": "Copyright (c) 2026 TechWithBaku",
+    "license": "MIT",
+    "licenseFile": "../LICENSE",
+    "shortDescription": "Local-first network discovery and monitoring",
+    "longDescription": "BakuNet discovers, maps and monitors the networks you administer. Everything stays on your computer.",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "macOS": { "minimumSystemVersion": "12.0" },
+    "linux": {
+      "deb": { "depends": ["iproute2"], "recommends": ["gnome-keyring | keepassxc | kwalletmanager"] },
+      "rpm": { "depends": ["iproute"] }
+    }
+  }
+}

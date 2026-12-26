@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-diag-ports"
+description = "Enables the diag_ports command without any pre-configured scope."
+commands.allow = ["diag_ports"]
+
+[[permission]]
+identifier = "deny-diag-ports"
+description = "Denies the diag_ports command without any pre-configured scope."
+commands.deny = ["diag_ports"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-topology-save-positions"
+description = "Enables the topology_save_positions command without any pre-configured scope."
+commands.allow = ["topology_save_positions"]
+
+[[permission]]
+identifier = "deny-topology-save-positions"
+description = "Denies the topology_save_positions command without any pre-configured scope."
+commands.deny = ["topology_save_positions"]

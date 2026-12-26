@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-onboard"
+description = "Enables the onboard command without any pre-configured scope."
+commands.allow = ["onboard"]
+
+[[permission]]
+identifier = "deny-onboard"
+description = "Denies the onboard command without any pre-configured scope."
+commands.deny = ["onboard"]

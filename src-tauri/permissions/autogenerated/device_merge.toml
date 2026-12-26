@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-device-merge"
+description = "Enables the device_merge command without any pre-configured scope."
+commands.allow = ["device_merge"]
+
+[[permission]]
+identifier = "deny-device-merge"
+description = "Denies the device_merge command without any pre-configured scope."
+commands.deny = ["device_merge"]

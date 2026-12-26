@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-bandwidth-live"
+description = "Enables the bandwidth_live command without any pre-configured scope."
+commands.allow = ["bandwidth_live"]
+
+[[permission]]
+identifier = "deny-bandwidth-live"
+description = "Denies the bandwidth_live command without any pre-configured scope."
+commands.deny = ["bandwidth_live"]
